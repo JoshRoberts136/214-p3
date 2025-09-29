@@ -1,0 +1,35 @@
+\doxysection{Chat\+History\+Iterator.\+h}
+\hypertarget{_chat_history_iterator_8h_source}{}\label{_chat_history_iterator_8h_source}\mbox{\hyperlink{_chat_history_iterator_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#ifndef\ CHATHISTORYITERATOR\_H}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#define\ CHATHISTORYITERATOR\_H}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{_iterator_8h}{Iterator.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <cstddef>}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_chat_history_iterator_a4df2215b4d5c2462a694e91df549b4f8}{ChatHistoryIterator}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_iterator}{Iterator}}<std::string>\ \{}
+\DoxyCodeLine{00025\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{const}\ std::vector<std::string>\&\ history;\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ currentIndex;\ }
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{class_chat_history_iterator_a4df2215b4d5c2462a694e91df549b4f8}{ChatHistoryIterator}}(\textcolor{keyword}{const}\ std::vector<std::string>\&\ chatHistory);}
+\DoxyCodeLine{00035\ \ \ \ \ }
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{class_chat_history_iterator_a61eab1e281768de3b154d4f9bc83f35e}{\string~ChatHistoryIterator}}();}
+\DoxyCodeLine{00040\ \ \ \ \ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_chat_history_iterator_a89ac181b508ba35a8bd61d84242fd860}{hasNext}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00046\ \ \ \ \ }
+\DoxyCodeLine{00051\ \ \ \ \ std::string\ \mbox{\hyperlink{class_chat_history_iterator_add4af2837bf1bc07e8ed81424cd719a9}{next}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00052\ \ \ \ \ }
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_chat_history_iterator_a853ecc9b44441366b123eb2ab8b85495}{reset}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00057\ \ \ \ \ }
+\DoxyCodeLine{00062\ \ \ \ \ std::string\ \mbox{\hyperlink{class_chat_history_iterator_a8abd5490779b179cb96b4fb18a7a2367}{current}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00063\ \};}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

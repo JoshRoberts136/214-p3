@@ -1,0 +1,138 @@
+\doxysection{Command Class Reference}
+\hypertarget{class_command}{}\label{class_command}\index{Command@{Command}}
+
+
+Abstract command class for the \doxylink{class_command}{Command} pattern.  
+
+
+
+
+{\ttfamily \#include $<$Command.\+h$>$}
+
+Inheritance diagram for Command\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_command}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_command_aea62c488b914842c63b67ef593dade27}{Command}} (\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_command}{Command}. \end{DoxyCompactList}\item 
+\Hypertarget{class_command_ab552bb3a07fdd1acbfd8ea76e69b2278}\label{class_command_ab552bb3a07fdd1acbfd8ea76e69b2278} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Command} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_command_a6fd7d9bd8df8bfc881e4d6c7cd1878b7}{execute}} ()=0
+\begin{DoxyCompactList}\small\item\em Execute the command (abstract) \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_command_a8d5692b59cbf3a3e84d8ffb5d9e7568b}{get\+Chat\+Room}} () const
+\begin{DoxyCompactList}\small\item\em Get the chat room. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_command_af7888c01bd598574841dc452a5090741}{get\+User}} () const
+\begin{DoxyCompactList}\small\item\em Get the user. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_command_a30003a6eb9afea6ed31e78470499dd07}{get\+Message}} () const
+\begin{DoxyCompactList}\small\item\em Get the message. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_command_a0e2628b5acc0a121147827396db2d6f1}\label{class_command_a0e2628b5acc0a121147827396db2d6f1} 
+\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} {\bfseries chat\+Room}
+\begin{DoxyCompactList}\small\item\em The chat room to operate on. \end{DoxyCompactList}\item 
+\Hypertarget{class_command_a9f5fb38008fd35b7dbb1ecb1b82b322a}\label{class_command_a9f5fb38008fd35b7dbb1ecb1b82b322a} 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} {\bfseries from\+User}
+\begin{DoxyCompactList}\small\item\em The user issuing the command. \end{DoxyCompactList}\item 
+\Hypertarget{class_command_aefb89941a5b2b0b0648cf7b98bb37762}\label{class_command_aefb89941a5b2b0b0648cf7b98bb37762} 
+std\+::string {\bfseries message}
+\begin{DoxyCompactList}\small\item\em The message content. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract command class for the \doxylink{class_command}{Command} pattern. 
+
+Defines the interface for all commands in the system, allowing encapsulation of requests as objects. 
+
+\label{doc-constructors}
+\Hypertarget{class_command_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_command_aea62c488b914842c63b67ef593dade27}\index{Command@{Command}!Command@{Command}}
+\index{Command@{Command}!Command@{Command}}
+\doxysubsubsection{\texorpdfstring{Command()}{Command()}}
+{\footnotesize\ttfamily \label{class_command_aea62c488b914842c63b67ef593dade27} 
+Command\+::\+Command (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{, }\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{, }\item[{const std\+::string \&}]{msg}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_command}{Command}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em room} & The chat room for the command \\
+\hline
+{\em user} & The user issuing the command \\
+\hline
+{\em msg} & The message content \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_command_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_command_a6fd7d9bd8df8bfc881e4d6c7cd1878b7}\index{Command@{Command}!execute@{execute}}
+\index{execute@{execute}!Command@{Command}}
+\doxysubsubsection{\texorpdfstring{execute()}{execute()}}
+{\footnotesize\ttfamily \label{class_command_a6fd7d9bd8df8bfc881e4d6c7cd1878b7} 
+virtual void Command\+::execute (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Execute the command (abstract) 
+
+
+
+Implemented in \mbox{\hyperlink{class_save_message_command_a3e4c17c1151344f72453efff696a088a}{Save\+Message\+Command}}, and \mbox{\hyperlink{class_send_message_command_ae6261a5ef02ead22e13d01ea5fc10e76}{Send\+Message\+Command}}.
+
+\Hypertarget{class_command_a8d5692b59cbf3a3e84d8ffb5d9e7568b}\index{Command@{Command}!getChatRoom@{getChatRoom}}
+\index{getChatRoom@{getChatRoom}!Command@{Command}}
+\doxysubsubsection{\texorpdfstring{getChatRoom()}{getChatRoom()}}
+{\footnotesize\ttfamily \label{class_command_a8d5692b59cbf3a3e84d8ffb5d9e7568b} 
+\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} Command\+::get\+Chat\+Room (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the chat room. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the chat room 
+\end{DoxyReturn}
+\Hypertarget{class_command_a30003a6eb9afea6ed31e78470499dd07}\index{Command@{Command}!getMessage@{getMessage}}
+\index{getMessage@{getMessage}!Command@{Command}}
+\doxysubsubsection{\texorpdfstring{getMessage()}{getMessage()}}
+{\footnotesize\ttfamily \label{class_command_a30003a6eb9afea6ed31e78470499dd07} 
+std\+::string Command\+::get\+Message (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the message. 
+
+\begin{DoxyReturn}{Returns}
+The message string 
+\end{DoxyReturn}
+\Hypertarget{class_command_af7888c01bd598574841dc452a5090741}\index{Command@{Command}!getUser@{getUser}}
+\index{getUser@{getUser}!Command@{Command}}
+\doxysubsubsection{\texorpdfstring{getUser()}{getUser()}}
+{\footnotesize\ttfamily \label{class_command_af7888c01bd598574841dc452a5090741} 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} Command\+::get\+User (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the user. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the user 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_command_8h}{Command.\+h}}\item 
+\mbox{\hyperlink{_command_8cpp}{Command.\+cpp}}\end{DoxyCompactItemize}

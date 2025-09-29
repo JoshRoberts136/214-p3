@@ -1,0 +1,133 @@
+\doxysection{Dogorithm Class Reference}
+\hypertarget{class_dogorithm}{}\label{class_dogorithm}\index{Dogorithm@{Dogorithm}}
+
+
+Concrete implementation of \doxylink{class_chat_room}{Chat\+Room} for dog lovers and algorithm enthusiasts.  
+
+
+
+
+{\ttfamily \#include $<$Dogorithm.\+h$>$}
+
+Inheritance diagram for Dogorithm\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_dogorithm}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_dogorithm_a75a033b9aaab1ab32dc56cbcc9531e60}\label{class_dogorithm_a75a033b9aaab1ab32dc56cbcc9531e60} 
+{\bfseries Dogorithm} ()
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_dogorithm}{Dogorithm}. \end{DoxyCompactList}\item 
+\Hypertarget{class_dogorithm_a4389efd983233f07d9c74db20b549620}\label{class_dogorithm_a4389efd983233f07d9c74db20b549620} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Dogorithm} ()
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_dogorithm_af32650fc62212dd15e07cfef5ba4f8ef}{register\+User}} (\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user) override
+\begin{DoxyCompactList}\small\item\em Register a user with the \doxylink{class_dogorithm}{Dogorithm} room. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_dogorithm_acb225404e4e8942b8d3e32d4b8dfa287}{remove\+User}} (\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user) override
+\begin{DoxyCompactList}\small\item\em Remove a user from the \doxylink{class_dogorithm}{Dogorithm} room. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_chat_room}{Chat\+Room}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_chat_room_a83fe27fd98b83eee2cefba80b1237753}{Chat\+Room}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_chat_room}{Chat\+Room}. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Chat\+Room} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_chat_room_a8e1f3b4f5ebc9ee213d10996f1caf105}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Get the room name. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_chat_room_ac3ba599c352d507dbb06ac0dd7784ffc}{send\+Message}} (const std\+::string \&message, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}from\+User)
+\begin{DoxyCompactList}\small\item\em Send a message to all users in the room. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_chat_room_a82c90622fc7a7b485993da22c3da92ac}{save\+Message}} (const std\+::string \&message, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}from\+User)
+\begin{DoxyCompactList}\small\item\em Save a message to the chat history. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_chat_room_a872a2e213f1a4f5212046beef803d51d}{get\+Users}} () const
+\begin{DoxyCompactList}\small\item\em Get all users in the room. \end{DoxyCompactList}\item 
+std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{class_chat_room_acdb62a71f48e0efac206c00e4cf365c3}{get\+Chat\+History}} () const
+\begin{DoxyCompactList}\small\item\em Get the chat history. \end{DoxyCompactList}\item 
+void {\bfseries display\+History} () const
+\begin{DoxyCompactList}\small\item\em Display the chat history. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_chat_history_iterator}{Chat\+History\+Iterator}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_chat_room_abd164f780cfe81f3f11420fa4f84820f}{create\+History\+Iterator}} () const
+\begin{DoxyCompactList}\small\item\em Create an iterator for the chat history. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_user_iterator}{User\+Iterator}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_chat_room_a217c8d644355fc9c6acd9e0ab647aaa4}{create\+User\+Iterator}} () const
+\begin{DoxyCompactList}\small\item\em Create an iterator for the users. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_subject}{Subject}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Subject} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_subject_a0884bfe374d352c6488a1e40c84246c8}{attach}} (\mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*}observer)
+\begin{DoxyCompactList}\small\item\em Attach an observer to the subject. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_subject_a752a7596d52ab986539232f8377ca92c}{detach}} (\mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*}observer)
+\begin{DoxyCompactList}\small\item\em Detach an observer from the subject. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_subject_a143f6f5851656e1ce2dd0825726f11c2}{notify}} (const std\+::string \&event, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)
+\begin{DoxyCompactList}\small\item\em Notify all observers of an event. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{class_chat_room}{Chat\+Room}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string {\bfseries room\+Name}
+\begin{DoxyCompactList}\small\item\em Name of the chat room. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries users}
+\begin{DoxyCompactList}\small\item\em List of users in the room. \end{DoxyCompactList}\item 
+std\+::vector$<$ std\+::string $>$ {\bfseries chat\+History}
+\begin{DoxyCompactList}\small\item\em History of all messages. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{class_subject}{Subject}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries observers}
+\begin{DoxyCompactList}\small\item\em List of observers. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Concrete implementation of \doxylink{class_chat_room}{Chat\+Room} for dog lovers and algorithm enthusiasts. 
+
+This class is a Concrete\+Mediator in the Mediator pattern. Also serves as a Concrete\+Aggregate in the \doxylink{class_iterator}{Iterator} pattern. 
+
+\label{doc-func-members}
+\Hypertarget{class_dogorithm_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_dogorithm_af32650fc62212dd15e07cfef5ba4f8ef}\index{Dogorithm@{Dogorithm}!registerUser@{registerUser}}
+\index{registerUser@{registerUser}!Dogorithm@{Dogorithm}}
+\doxysubsubsection{\texorpdfstring{registerUser()}{registerUser()}}
+{\footnotesize\ttfamily \label{class_dogorithm_af32650fc62212dd15e07cfef5ba4f8ef} 
+void Dogorithm\+::register\+User (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Register a user with the \doxylink{class_dogorithm}{Dogorithm} room. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user} & The user to register \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_chat_room_ad7d4fe63622992ee74913a0c04c1b840}{Chat\+Room}}.
+
+\Hypertarget{class_dogorithm_acb225404e4e8942b8d3e32d4b8dfa287}\index{Dogorithm@{Dogorithm}!removeUser@{removeUser}}
+\index{removeUser@{removeUser}!Dogorithm@{Dogorithm}}
+\doxysubsubsection{\texorpdfstring{removeUser()}{removeUser()}}
+{\footnotesize\ttfamily \label{class_dogorithm_acb225404e4e8942b8d3e32d4b8dfa287} 
+void Dogorithm\+::remove\+User (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Remove a user from the \doxylink{class_dogorithm}{Dogorithm} room. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user} & The user to remove \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_chat_room_a01c7ea1d26aefc886c0f8b2bc63ade28}{Chat\+Room}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_dogorithm_8h}{Dogorithm.\+h}}\item 
+\mbox{\hyperlink{_dogorithm_8cpp}{Dogorithm.\+cpp}}\end{DoxyCompactItemize}

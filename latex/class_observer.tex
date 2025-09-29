@@ -1,0 +1,63 @@
+\doxysection{Observer Class Reference}
+\hypertarget{class_observer}{}\label{class_observer}\index{Observer@{Observer}}
+
+
+Abstract observer interface for the \doxylink{class_observer}{Observer} pattern.  
+
+
+
+
+{\ttfamily \#include $<$Observer.\+h$>$}
+
+Inheritance diagram for Observer\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_observer}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_observer_afcc6b67be6c386f2f3d2c363aa59cb47}\label{class_observer_afcc6b67be6c386f2f3d2c363aa59cb47} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Observer} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_observer_ac278862c94cb75661c2e6612dc2a181b}{update}} (const std\+::string \&event, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)=0
+\begin{DoxyCompactList}\small\item\em Update method called when observed event occurs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract observer interface for the \doxylink{class_observer}{Observer} pattern. 
+
+Defines the interface for observers that want to be notified of events in the system. 
+
+\label{doc-func-members}
+\Hypertarget{class_observer_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_observer_ac278862c94cb75661c2e6612dc2a181b}\index{Observer@{Observer}!update@{update}}
+\index{update@{update}!Observer@{Observer}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily \label{class_observer_ac278862c94cb75661c2e6612dc2a181b} 
+virtual void Observer\+::update (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{event}{, }\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{, }\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Update method called when observed event occurs. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & The type of event that occurred \\
+\hline
+{\em user} & The user involved in the event \\
+\hline
+{\em room} & The chat room where the event occurred \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_notification_system_ac4f79f62b4ecdc5401fbf3f2b5b33904}{Notification\+System}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_observer_8h}{Observer.\+h}}\end{DoxyCompactItemize}

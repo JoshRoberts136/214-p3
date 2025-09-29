@@ -1,0 +1,100 @@
+\doxysection{Subject Class Reference}
+\hypertarget{class_subject}{}\label{class_subject}\index{Subject@{Subject}}
+
+
+Abstract subject interface for the \doxylink{class_observer}{Observer} pattern.  
+
+
+
+
+{\ttfamily \#include $<$Subject.\+h$>$}
+
+Inheritance diagram for Subject\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_subject}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_subject_ae5980067d5ec5522db5a0d78100a34be}\label{class_subject_ae5980067d5ec5522db5a0d78100a34be} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Subject} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_subject_a0884bfe374d352c6488a1e40c84246c8}{attach}} (\mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*}observer)
+\begin{DoxyCompactList}\small\item\em Attach an observer to the subject. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_subject_a752a7596d52ab986539232f8377ca92c}{detach}} (\mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*}observer)
+\begin{DoxyCompactList}\small\item\em Detach an observer from the subject. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_subject_a143f6f5851656e1ce2dd0825726f11c2}{notify}} (const std\+::string \&event, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)
+\begin{DoxyCompactList}\small\item\em Notify all observers of an event. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_subject_a39d24e695db0a792799b351dbebde992}\label{class_subject_a39d24e695db0a792799b351dbebde992} 
+std\+::vector$<$ \mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries observers}
+\begin{DoxyCompactList}\small\item\em List of observers. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract subject interface for the \doxylink{class_observer}{Observer} pattern. 
+
+Defines the interface for subjects that maintain a list of observers and notify them of events. 
+
+\label{doc-func-members}
+\Hypertarget{class_subject_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_subject_a0884bfe374d352c6488a1e40c84246c8}\index{Subject@{Subject}!attach@{attach}}
+\index{attach@{attach}!Subject@{Subject}}
+\doxysubsubsection{\texorpdfstring{attach()}{attach()}}
+{\footnotesize\ttfamily \label{class_subject_a0884bfe374d352c6488a1e40c84246c8} 
+void Subject\+::attach (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*}}]{observer}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Attach an observer to the subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em observer} & The observer to attach \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_subject_a752a7596d52ab986539232f8377ca92c}\index{Subject@{Subject}!detach@{detach}}
+\index{detach@{detach}!Subject@{Subject}}
+\doxysubsubsection{\texorpdfstring{detach()}{detach()}}
+{\footnotesize\ttfamily \label{class_subject_a752a7596d52ab986539232f8377ca92c} 
+void Subject\+::detach (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_observer}{Observer}} \texorpdfstring{$\ast$}{*}}]{observer}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Detach an observer from the subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em observer} & The observer to detach \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_subject_a143f6f5851656e1ce2dd0825726f11c2}\index{Subject@{Subject}!notify@{notify}}
+\index{notify@{notify}!Subject@{Subject}}
+\doxysubsubsection{\texorpdfstring{notify()}{notify()}}
+{\footnotesize\ttfamily \label{class_subject_a143f6f5851656e1ce2dd0825726f11c2} 
+void Subject\+::notify (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{event}{, }\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{, }\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Notify all observers of an event. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & The type of event that occurred \\
+\hline
+{\em user} & The user involved in the event \\
+\hline
+{\em room} & The chat room where the event occurred \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_subject_8h}{Subject.\+h}}\item 
+\mbox{\hyperlink{_subject_8cpp}{Subject.\+cpp}}\end{DoxyCompactItemize}

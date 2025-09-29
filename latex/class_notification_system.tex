@@ -1,0 +1,91 @@
+\doxysection{Notification\+System Class Reference}
+\hypertarget{class_notification_system}{}\label{class_notification_system}\index{NotificationSystem@{NotificationSystem}}
+
+
+Concrete observer for system notifications.  
+
+
+
+
+{\ttfamily \#include $<$Notification\+System.\+h$>$}
+
+Inheritance diagram for Notification\+System\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_notification_system}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_notification_system_ad595c346b25590ce90b488b5c6102f24}{Notification\+System}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_notification_system}{Notification\+System}. \end{DoxyCompactList}\item 
+\Hypertarget{class_notification_system_a0f48f431baacbe6b08b86fff2402314f}\label{class_notification_system_a0f48f431baacbe6b08b86fff2402314f} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Notification\+System} ()
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_notification_system_ac4f79f62b4ecdc5401fbf3f2b5b33904}{update}} (const std\+::string \&event, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room) override
+\begin{DoxyCompactList}\small\item\em Update method called when observed event occurs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_observer}{Observer}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Observer} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Concrete observer for system notifications. 
+
+This class is a Concrete\+Observer in the \doxylink{class_observer}{Observer} pattern, implementing system-\/wide notifications for user events. 
+
+\label{doc-constructors}
+\Hypertarget{class_notification_system_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_notification_system_ad595c346b25590ce90b488b5c6102f24}\index{NotificationSystem@{NotificationSystem}!NotificationSystem@{NotificationSystem}}
+\index{NotificationSystem@{NotificationSystem}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{NotificationSystem()}{NotificationSystem()}}
+{\footnotesize\ttfamily \label{class_notification_system_ad595c346b25590ce90b488b5c6102f24} 
+Notification\+System\+::\+Notification\+System (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_notification_system}{Notification\+System}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the notification system \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_notification_system_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_notification_system_ac4f79f62b4ecdc5401fbf3f2b5b33904}\index{NotificationSystem@{NotificationSystem}!update@{update}}
+\index{update@{update}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily \label{class_notification_system_ac4f79f62b4ecdc5401fbf3f2b5b33904} 
+void Notification\+System\+::update (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{event}{, }\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{, }\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Update method called when observed event occurs. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & The type of event that occurred \\
+\hline
+{\em user} & The user involved in the event \\
+\hline
+{\em room} & The chat room where the event occurred \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{class_observer_ac278862c94cb75661c2e6612dc2a181b}{Observer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_notification_system_8h}{Notification\+System.\+h}}\item 
+\mbox{\hyperlink{_notification_system_8cpp}{Notification\+System.\+cpp}}\end{DoxyCompactItemize}

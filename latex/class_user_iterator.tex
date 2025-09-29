@@ -1,0 +1,139 @@
+\doxysection{User\+Iterator Class Reference}
+\hypertarget{class_user_iterator}{}\label{class_user_iterator}\index{UserIterator@{UserIterator}}
+
+
+Concrete iterator for traversing chat room users.  
+
+
+
+
+{\ttfamily \#include $<$User\+Iterator.\+h$>$}
+
+Inheritance diagram for User\+Iterator\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_user_iterator}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_user_iterator_a83018d22cbb1065fba34ee162eac2aca}{User\+Iterator}} (const std\+::vector$<$ \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} $>$ \&user\+List)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_user_iterator}{User\+Iterator}. \end{DoxyCompactList}\item 
+\Hypertarget{class_user_iterator_a2400a6d3608c6e4964c41989889a1225}\label{class_user_iterator_a2400a6d3608c6e4964c41989889a1225} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+User\+Iterator} ()
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_user_iterator_a45f9ba1340aa1c006e7535ca59fbeaba}{has\+Next}} () override
+\begin{DoxyCompactList}\small\item\em Check if there are more users. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_user_iterator_a19a509933877f5ee362c8ef5c10f1d05}{next}} () override
+\begin{DoxyCompactList}\small\item\em Get the next user. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_user_iterator_a2434f9f8d31fb5d37611893636dc16c6}{reset}} () override
+\begin{DoxyCompactList}\small\item\em Reset the iterator to the beginning. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_user_iterator_a8f169118b11333ff955527604c7b0180}{current}} () override
+\begin{DoxyCompactList}\small\item\em Get the current user without advancing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_iterator}{Iterator$<$ User \texorpdfstring{$\ast$}{*} $>$}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Iterator} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Concrete iterator for traversing chat room users. 
+
+This class is a Concrete\+Iterator in the \doxylink{class_iterator}{Iterator} pattern, providing a way to traverse chat room users without exposing the internal structure of the user collection. 
+
+\label{doc-constructors}
+\Hypertarget{class_user_iterator_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_user_iterator_a83018d22cbb1065fba34ee162eac2aca}\index{UserIterator@{UserIterator}!UserIterator@{UserIterator}}
+\index{UserIterator@{UserIterator}!UserIterator@{UserIterator}}
+\doxysubsubsection{\texorpdfstring{UserIterator()}{UserIterator()}}
+{\footnotesize\ttfamily \label{class_user_iterator_a83018d22cbb1065fba34ee162eac2aca} 
+User\+Iterator\+::\+User\+Iterator (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} $>$ \&}]{user\+List}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_user_iterator}{User\+Iterator}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user\+List} & Reference to the users vector \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_user_iterator_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_user_iterator_a8f169118b11333ff955527604c7b0180}\index{UserIterator@{UserIterator}!current@{current}}
+\index{current@{current}!UserIterator@{UserIterator}}
+\doxysubsubsection{\texorpdfstring{current()}{current()}}
+{\footnotesize\ttfamily \label{class_user_iterator_a8f169118b11333ff955527604c7b0180} 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} User\+Iterator\+::current (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the current user without advancing. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the current user 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_iterator_adba72cd398eeb61af49f805b25eb262f}{Iterator$<$ User \texorpdfstring{$\ast$}{*} $>$}}.
+
+\Hypertarget{class_user_iterator_a45f9ba1340aa1c006e7535ca59fbeaba}\index{UserIterator@{UserIterator}!hasNext@{hasNext}}
+\index{hasNext@{hasNext}!UserIterator@{UserIterator}}
+\doxysubsubsection{\texorpdfstring{hasNext()}{hasNext()}}
+{\footnotesize\ttfamily \label{class_user_iterator_a45f9ba1340aa1c006e7535ca59fbeaba} 
+bool User\+Iterator\+::has\+Next (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Check if there are more users. 
+
+\begin{DoxyReturn}{Returns}
+True if there are more users, false otherwise 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_iterator_ac739493f5b0ef3333abf23c551e416f0}{Iterator$<$ User \texorpdfstring{$\ast$}{*} $>$}}.
+
+\Hypertarget{class_user_iterator_a19a509933877f5ee362c8ef5c10f1d05}\index{UserIterator@{UserIterator}!next@{next}}
+\index{next@{next}!UserIterator@{UserIterator}}
+\doxysubsubsection{\texorpdfstring{next()}{next()}}
+{\footnotesize\ttfamily \label{class_user_iterator_a19a509933877f5ee362c8ef5c10f1d05} 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} User\+Iterator\+::next (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the next user. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the next user 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_iterator_a312531d070e7e2abc84043c6ecd21ed4}{Iterator$<$ User \texorpdfstring{$\ast$}{*} $>$}}.
+
+\Hypertarget{class_user_iterator_a2434f9f8d31fb5d37611893636dc16c6}\index{UserIterator@{UserIterator}!reset@{reset}}
+\index{reset@{reset}!UserIterator@{UserIterator}}
+\doxysubsubsection{\texorpdfstring{reset()}{reset()}}
+{\footnotesize\ttfamily \label{class_user_iterator_a2434f9f8d31fb5d37611893636dc16c6} 
+void User\+Iterator\+::reset (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Reset the iterator to the beginning. 
+
+
+
+Implements \mbox{\hyperlink{class_iterator_a5c284e826d7d2ad400c10167ba643199}{Iterator$<$ User \texorpdfstring{$\ast$}{*} $>$}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_user_iterator_8h}{User\+Iterator.\+h}}\item 
+\mbox{\hyperlink{_user_iterator_8cpp}{User\+Iterator.\+cpp}}\end{DoxyCompactItemize}

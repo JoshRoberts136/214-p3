@@ -1,0 +1,139 @@
+\doxysection{Chat\+History\+Iterator Class Reference}
+\hypertarget{class_chat_history_iterator}{}\label{class_chat_history_iterator}\index{ChatHistoryIterator@{ChatHistoryIterator}}
+
+
+Concrete iterator for traversing chat history messages.  
+
+
+
+
+{\ttfamily \#include $<$Chat\+History\+Iterator.\+h$>$}
+
+Inheritance diagram for Chat\+History\+Iterator\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_chat_history_iterator}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_chat_history_iterator_a4df2215b4d5c2462a694e91df549b4f8}{Chat\+History\+Iterator}} (const std\+::vector$<$ std\+::string $>$ \&chat\+History)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_chat_history_iterator}{Chat\+History\+Iterator}. \end{DoxyCompactList}\item 
+\Hypertarget{class_chat_history_iterator_a61eab1e281768de3b154d4f9bc83f35e}\label{class_chat_history_iterator_a61eab1e281768de3b154d4f9bc83f35e} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Chat\+History\+Iterator} ()
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_chat_history_iterator_a89ac181b508ba35a8bd61d84242fd860}{has\+Next}} () override
+\begin{DoxyCompactList}\small\item\em Check if there are more messages. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_chat_history_iterator_add4af2837bf1bc07e8ed81424cd719a9}{next}} () override
+\begin{DoxyCompactList}\small\item\em Get the next message. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_chat_history_iterator_a853ecc9b44441366b123eb2ab8b85495}{reset}} () override
+\begin{DoxyCompactList}\small\item\em Reset the iterator to the beginning. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_chat_history_iterator_a8abd5490779b179cb96b4fb18a7a2367}{current}} () override
+\begin{DoxyCompactList}\small\item\em Get the current message without advancing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_iterator}{Iterator$<$ std\+::string $>$}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Iterator} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Concrete iterator for traversing chat history messages. 
+
+This class is a Concrete\+Iterator in the \doxylink{class_iterator}{Iterator} pattern, providing a way to traverse chat room message history without exposing the internal structure of the chat history collection. 
+
+\label{doc-constructors}
+\Hypertarget{class_chat_history_iterator_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_chat_history_iterator_a4df2215b4d5c2462a694e91df549b4f8}\index{ChatHistoryIterator@{ChatHistoryIterator}!ChatHistoryIterator@{ChatHistoryIterator}}
+\index{ChatHistoryIterator@{ChatHistoryIterator}!ChatHistoryIterator@{ChatHistoryIterator}}
+\doxysubsubsection{\texorpdfstring{ChatHistoryIterator()}{ChatHistoryIterator()}}
+{\footnotesize\ttfamily \label{class_chat_history_iterator_a4df2215b4d5c2462a694e91df549b4f8} 
+Chat\+History\+Iterator\+::\+Chat\+History\+Iterator (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ std\+::string $>$ \&}]{chat\+History}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_chat_history_iterator}{Chat\+History\+Iterator}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em chat\+History} & Reference to the chat history vector \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_chat_history_iterator_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_chat_history_iterator_a8abd5490779b179cb96b4fb18a7a2367}\index{ChatHistoryIterator@{ChatHistoryIterator}!current@{current}}
+\index{current@{current}!ChatHistoryIterator@{ChatHistoryIterator}}
+\doxysubsubsection{\texorpdfstring{current()}{current()}}
+{\footnotesize\ttfamily \label{class_chat_history_iterator_a8abd5490779b179cb96b4fb18a7a2367} 
+std\+::string Chat\+History\+Iterator\+::current (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the current message without advancing. 
+
+\begin{DoxyReturn}{Returns}
+The current message 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_iterator_adba72cd398eeb61af49f805b25eb262f}{Iterator$<$ std\+::string $>$}}.
+
+\Hypertarget{class_chat_history_iterator_a89ac181b508ba35a8bd61d84242fd860}\index{ChatHistoryIterator@{ChatHistoryIterator}!hasNext@{hasNext}}
+\index{hasNext@{hasNext}!ChatHistoryIterator@{ChatHistoryIterator}}
+\doxysubsubsection{\texorpdfstring{hasNext()}{hasNext()}}
+{\footnotesize\ttfamily \label{class_chat_history_iterator_a89ac181b508ba35a8bd61d84242fd860} 
+bool Chat\+History\+Iterator\+::has\+Next (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Check if there are more messages. 
+
+\begin{DoxyReturn}{Returns}
+True if there are more messages, false otherwise 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_iterator_ac739493f5b0ef3333abf23c551e416f0}{Iterator$<$ std\+::string $>$}}.
+
+\Hypertarget{class_chat_history_iterator_add4af2837bf1bc07e8ed81424cd719a9}\index{ChatHistoryIterator@{ChatHistoryIterator}!next@{next}}
+\index{next@{next}!ChatHistoryIterator@{ChatHistoryIterator}}
+\doxysubsubsection{\texorpdfstring{next()}{next()}}
+{\footnotesize\ttfamily \label{class_chat_history_iterator_add4af2837bf1bc07e8ed81424cd719a9} 
+std\+::string Chat\+History\+Iterator\+::next (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the next message. 
+
+\begin{DoxyReturn}{Returns}
+The next message in the history 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_iterator_a312531d070e7e2abc84043c6ecd21ed4}{Iterator$<$ std\+::string $>$}}.
+
+\Hypertarget{class_chat_history_iterator_a853ecc9b44441366b123eb2ab8b85495}\index{ChatHistoryIterator@{ChatHistoryIterator}!reset@{reset}}
+\index{reset@{reset}!ChatHistoryIterator@{ChatHistoryIterator}}
+\doxysubsubsection{\texorpdfstring{reset()}{reset()}}
+{\footnotesize\ttfamily \label{class_chat_history_iterator_a853ecc9b44441366b123eb2ab8b85495} 
+void Chat\+History\+Iterator\+::reset (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Reset the iterator to the beginning. 
+
+
+
+Implements \mbox{\hyperlink{class_iterator_a5c284e826d7d2ad400c10167ba643199}{Iterator$<$ std\+::string $>$}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_chat_history_iterator_8h}{Chat\+History\+Iterator.\+h}}\item 
+\mbox{\hyperlink{_chat_history_iterator_8cpp}{Chat\+History\+Iterator.\+cpp}}\end{DoxyCompactItemize}

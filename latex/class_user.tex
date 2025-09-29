@@ -1,0 +1,205 @@
+\doxysection{User Class Reference}
+\hypertarget{class_user}{}\label{class_user}\index{User@{User}}
+
+
+Represents a user in the Pet\+Space chat application.  
+
+
+
+
+{\ttfamily \#include $<$User.\+h$>$}
+
+Inheritance diagram for User\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_user}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_user_aa07d4a3ff7450c7e7ab0ceee7d463fb6}{User}} (const std\+::string \&user\+Name)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_user}{User}. \end{DoxyCompactList}\item 
+\Hypertarget{class_user_ac00b72ad64eb4149f7b21b9f5468c2b2}\label{class_user_ac00b72ad64eb4149f7b21b9f5468c2b2} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+User} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_user_a446a64e63adafbc2e1428532275ad6a1}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Get the user\textquotesingle{}s name. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_user_ad5420217cf74e7806495935b5beaa934}{send}} (const std\+::string \&message, \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)
+\begin{DoxyCompactList}\small\item\em Send a message to a specific chat room. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_user_a2343b6dee64577090bced7bb4ae4d5ca}{receive}} (const std\+::string \&message, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}from\+User, \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)
+\begin{DoxyCompactList}\small\item\em Receive a message from a chat room. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_user_a884c0841b76a96c33383d2166e0207ad}{join\+Room}} (\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)
+\begin{DoxyCompactList}\small\item\em Join a chat room. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_user_aeff3ae2cbf7464d007c2e1537dde9eb9}{leave\+Room}} (\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room)
+\begin{DoxyCompactList}\small\item\em Leave a chat room. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_user_a40b0f3772906a022151037db5aaea30f}{add\+Command}} (\mbox{\hyperlink{class_command}{Command}} \texorpdfstring{$\ast$}{*}command)
+\begin{DoxyCompactList}\small\item\em Add a command to the execution queue. \end{DoxyCompactList}\item 
+\Hypertarget{class_user_a44388bdb8fb6accbe7fe143541c3d98d}\label{class_user_a44388bdb8fb6accbe7fe143541c3d98d} 
+void {\bfseries execute\+All} ()
+\begin{DoxyCompactList}\small\item\em Execute all queued commands. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_user_a28be513335862af02a69b9e9c124cfe1}{get\+Chat\+Rooms}} () const
+\begin{DoxyCompactList}\small\item\em Get all chat rooms the user is part of. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_user_a085d8d69282b6298964eab8351584536}\label{class_user_a085d8d69282b6298964eab8351584536} 
+std\+::string {\bfseries name}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_user}{User}\textquotesingle{}s display name. \end{DoxyCompactList}\item 
+\Hypertarget{class_user_a58505cd2204f4e0876a076631c0fd287}\label{class_user_a58505cd2204f4e0876a076631c0fd287} 
+std\+::vector$<$ \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries chat\+Rooms}
+\begin{DoxyCompactList}\small\item\em Chat rooms the user has joined. \end{DoxyCompactList}\item 
+\Hypertarget{class_user_acde88b39dd2b554597b1864c267ff581}\label{class_user_acde88b39dd2b554597b1864c267ff581} 
+std\+::vector$<$ \mbox{\hyperlink{class_command}{Command}} \texorpdfstring{$\ast$}{*} $>$ {\bfseries command\+Queue}
+\begin{DoxyCompactList}\small\item\em Queue of commands to execute. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a user in the Pet\+Space chat application. 
+
+Part of the Mediator pattern as a Colleague. Also serves as the Invoker in the \doxylink{class_command}{Command} pattern. 
+
+\label{doc-constructors}
+\Hypertarget{class_user_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_user_aa07d4a3ff7450c7e7ab0ceee7d463fb6}\index{User@{User}!User@{User}}
+\index{User@{User}!User@{User}}
+\doxysubsubsection{\texorpdfstring{User()}{User()}}
+{\footnotesize\ttfamily \label{class_user_aa07d4a3ff7450c7e7ab0ceee7d463fb6} 
+User\+::\+User (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{user\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_user}{User}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em user\+Name} & The display name for the user \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_user_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_user_a40b0f3772906a022151037db5aaea30f}\index{User@{User}!addCommand@{addCommand}}
+\index{addCommand@{addCommand}!User@{User}}
+\doxysubsubsection{\texorpdfstring{addCommand()}{addCommand()}}
+{\footnotesize\ttfamily \label{class_user_a40b0f3772906a022151037db5aaea30f} 
+void User\+::add\+Command (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_command}{Command}} \texorpdfstring{$\ast$}{*}}]{command}{}\end{DoxyParamCaption})}
+
+
+
+Add a command to the execution queue. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em command} & The command to add \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_user_a28be513335862af02a69b9e9c124cfe1}\index{User@{User}!getChatRooms@{getChatRooms}}
+\index{getChatRooms@{getChatRooms}!User@{User}}
+\doxysubsubsection{\texorpdfstring{getChatRooms()}{getChatRooms()}}
+{\footnotesize\ttfamily \label{class_user_a28be513335862af02a69b9e9c124cfe1} 
+std\+::vector$<$ \mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} $>$ User\+::get\+Chat\+Rooms (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get all chat rooms the user is part of. 
+
+\begin{DoxyReturn}{Returns}
+Vector of chat room pointers 
+\end{DoxyReturn}
+\Hypertarget{class_user_a446a64e63adafbc2e1428532275ad6a1}\index{User@{User}!getName@{getName}}
+\index{getName@{getName}!User@{User}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily \label{class_user_a446a64e63adafbc2e1428532275ad6a1} 
+std\+::string User\+::get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the user\textquotesingle{}s name. 
+
+\begin{DoxyReturn}{Returns}
+The user\textquotesingle{}s display name 
+\end{DoxyReturn}
+\Hypertarget{class_user_a884c0841b76a96c33383d2166e0207ad}\index{User@{User}!joinRoom@{joinRoom}}
+\index{joinRoom@{joinRoom}!User@{User}}
+\doxysubsubsection{\texorpdfstring{joinRoom()}{joinRoom()}}
+{\footnotesize\ttfamily \label{class_user_a884c0841b76a96c33383d2166e0207ad} 
+void User\+::join\+Room (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})}
+
+
+
+Join a chat room. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em room} & The chat room to join \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_user_aeff3ae2cbf7464d007c2e1537dde9eb9}\index{User@{User}!leaveRoom@{leaveRoom}}
+\index{leaveRoom@{leaveRoom}!User@{User}}
+\doxysubsubsection{\texorpdfstring{leaveRoom()}{leaveRoom()}}
+{\footnotesize\ttfamily \label{class_user_aeff3ae2cbf7464d007c2e1537dde9eb9} 
+void User\+::leave\+Room (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})}
+
+
+
+Leave a chat room. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em room} & The chat room to leave \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_user_a2343b6dee64577090bced7bb4ae4d5ca}\index{User@{User}!receive@{receive}}
+\index{receive@{receive}!User@{User}}
+\doxysubsubsection{\texorpdfstring{receive()}{receive()}}
+{\footnotesize\ttfamily \label{class_user_a2343b6dee64577090bced7bb4ae4d5ca} 
+void User\+::receive (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message}{, }\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{from\+User}{, }\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Receive a message from a chat room. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & The message content received \\
+\hline
+{\em from\+User} & The user who sent the message \\
+\hline
+{\em room} & The chat room the message came from \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{class_regular_user_abf98879fde51fe44ddd537a2752c9615}{Regular\+User}}.
+
+\Hypertarget{class_user_ad5420217cf74e7806495935b5beaa934}\index{User@{User}!send@{send}}
+\index{send@{send}!User@{User}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily \label{class_user_ad5420217cf74e7806495935b5beaa934} 
+void User\+::send (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message}{, }\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Send a message to a specific chat room. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & The message content to send \\
+\hline
+{\em room} & The chat room to send the message to \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{class_regular_user_a2646347e61280850bb8e23a48033d480}{Regular\+User}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_user_8h}{User.\+h}}\item 
+\mbox{\hyperlink{_user_8cpp}{User.\+cpp}}\end{DoxyCompactItemize}

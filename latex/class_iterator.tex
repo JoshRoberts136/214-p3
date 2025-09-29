@@ -1,0 +1,116 @@
+\doxysection{Iterator\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{class_iterator}{}\label{class_iterator}\index{Iterator$<$ T $>$@{Iterator$<$ T $>$}}
+
+
+Abstract iterator interface for traversing collections.  
+
+
+
+
+{\ttfamily \#include $<$Iterator.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_iterator_a9e5aab5b020f674497ee9752ab31db8a}\label{class_iterator_a9e5aab5b020f674497ee9752ab31db8a} 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Iterator} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_iterator_ac739493f5b0ef3333abf23c551e416f0}{has\+Next}} ()=0
+\begin{DoxyCompactList}\small\item\em Check if there are more elements. \end{DoxyCompactList}\item 
+virtual T \mbox{\hyperlink{class_iterator_a312531d070e7e2abc84043c6ecd21ed4}{next}} ()=0
+\begin{DoxyCompactList}\small\item\em Get the next element. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_iterator_a5c284e826d7d2ad400c10167ba643199}{reset}} ()=0
+\begin{DoxyCompactList}\small\item\em Reset the iterator to the beginning. \end{DoxyCompactList}\item 
+virtual T \mbox{\hyperlink{class_iterator_adba72cd398eeb61af49f805b25eb262f}{current}} ()=0
+\begin{DoxyCompactList}\small\item\em Get the current element without advancing. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class Iterator$<$ T $>$}
+Abstract iterator interface for traversing collections. 
+
+Template class defining the interface for the \doxylink{class_iterator}{Iterator} pattern, allowing traversal of collections without exposing their internal structure. 
+\begin{DoxyTemplParams}{Template Parameters}
+{\em T} & The type of elements to iterate over \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_iterator_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_iterator_adba72cd398eeb61af49f805b25eb262f}\index{Iterator$<$ T $>$@{Iterator$<$ T $>$}!current@{current}}
+\index{current@{current}!Iterator$<$ T $>$@{Iterator$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{current()}{current()}}
+{\footnotesize\ttfamily \label{class_iterator_adba72cd398eeb61af49f805b25eb262f} 
+template$<$typename T$>$ \\
+virtual T \mbox{\hyperlink{class_iterator}{Iterator}}$<$ T $>$\+::current (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Get the current element without advancing. 
+
+\begin{DoxyReturn}{Returns}
+The current element 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_chat_history_iterator_a8abd5490779b179cb96b4fb18a7a2367}{Chat\+History\+Iterator}}, and \mbox{\hyperlink{class_user_iterator_a8f169118b11333ff955527604c7b0180}{User\+Iterator}}.
+
+\Hypertarget{class_iterator_ac739493f5b0ef3333abf23c551e416f0}\index{Iterator$<$ T $>$@{Iterator$<$ T $>$}!hasNext@{hasNext}}
+\index{hasNext@{hasNext}!Iterator$<$ T $>$@{Iterator$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{hasNext()}{hasNext()}}
+{\footnotesize\ttfamily \label{class_iterator_ac739493f5b0ef3333abf23c551e416f0} 
+template$<$typename T$>$ \\
+virtual bool \mbox{\hyperlink{class_iterator}{Iterator}}$<$ T $>$\+::has\+Next (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Check if there are more elements. 
+
+\begin{DoxyReturn}{Returns}
+True if there are more elements, false otherwise 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_chat_history_iterator_a89ac181b508ba35a8bd61d84242fd860}{Chat\+History\+Iterator}}, and \mbox{\hyperlink{class_user_iterator_a45f9ba1340aa1c006e7535ca59fbeaba}{User\+Iterator}}.
+
+\Hypertarget{class_iterator_a312531d070e7e2abc84043c6ecd21ed4}\index{Iterator$<$ T $>$@{Iterator$<$ T $>$}!next@{next}}
+\index{next@{next}!Iterator$<$ T $>$@{Iterator$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{next()}{next()}}
+{\footnotesize\ttfamily \label{class_iterator_a312531d070e7e2abc84043c6ecd21ed4} 
+template$<$typename T$>$ \\
+virtual T \mbox{\hyperlink{class_iterator}{Iterator}}$<$ T $>$\+::next (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Get the next element. 
+
+\begin{DoxyReturn}{Returns}
+The next element in the collection 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_chat_history_iterator_add4af2837bf1bc07e8ed81424cd719a9}{Chat\+History\+Iterator}}, and \mbox{\hyperlink{class_user_iterator_a19a509933877f5ee362c8ef5c10f1d05}{User\+Iterator}}.
+
+\Hypertarget{class_iterator_a5c284e826d7d2ad400c10167ba643199}\index{Iterator$<$ T $>$@{Iterator$<$ T $>$}!reset@{reset}}
+\index{reset@{reset}!Iterator$<$ T $>$@{Iterator$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{reset()}{reset()}}
+{\footnotesize\ttfamily \label{class_iterator_a5c284e826d7d2ad400c10167ba643199} 
+template$<$typename T$>$ \\
+virtual void \mbox{\hyperlink{class_iterator}{Iterator}}$<$ T $>$\+::reset (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Reset the iterator to the beginning. 
+
+
+
+Implemented in \mbox{\hyperlink{class_chat_history_iterator_a853ecc9b44441366b123eb2ab8b85495}{Chat\+History\+Iterator}}, and \mbox{\hyperlink{class_user_iterator_a2434f9f8d31fb5d37611893636dc16c6}{User\+Iterator}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_iterator_8h}{Iterator.\+h}}\end{DoxyCompactItemize}

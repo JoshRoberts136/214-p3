@@ -1,0 +1,104 @@
+\doxysection{Send\+Message\+Command Class Reference}
+\hypertarget{class_send_message_command}{}\label{class_send_message_command}\index{SendMessageCommand@{SendMessageCommand}}
+
+
+Concrete command for sending messages to users in a chat room.  
+
+
+
+
+{\ttfamily \#include $<$Send\+Message\+Command.\+h$>$}
+
+Inheritance diagram for Send\+Message\+Command\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_send_message_command}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_send_message_command_a55a31ff1f34c2715025bd607dd532d71}{Send\+Message\+Command}} (\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_send_message_command}{Send\+Message\+Command}. \end{DoxyCompactList}\item 
+\Hypertarget{class_send_message_command_a60b7013c10d694fc62836c42b4a42f9e}\label{class_send_message_command_a60b7013c10d694fc62836c42b4a42f9e} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Send\+Message\+Command} ()
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_send_message_command_ae6261a5ef02ead22e13d01ea5fc10e76}{execute}} () override
+\begin{DoxyCompactList}\small\item\em Execute the send message command. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_command}{Command}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_command_aea62c488b914842c63b67ef593dade27}{Command}} (\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}room, \mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}user, const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_command}{Command}. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Command} ()
+\begin{DoxyCompactList}\small\item\em Virtual destructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_command_a8d5692b59cbf3a3e84d8ffb5d9e7568b}{get\+Chat\+Room}} () const
+\begin{DoxyCompactList}\small\item\em Get the chat room. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_command_af7888c01bd598574841dc452a5090741}{get\+User}} () const
+\begin{DoxyCompactList}\small\item\em Get the user. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_command_a30003a6eb9afea6ed31e78470499dd07}{get\+Message}} () const
+\begin{DoxyCompactList}\small\item\em Get the message. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{class_command}{Command}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*} {\bfseries chat\+Room}
+\begin{DoxyCompactList}\small\item\em The chat room to operate on. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*} {\bfseries from\+User}
+\begin{DoxyCompactList}\small\item\em The user issuing the command. \end{DoxyCompactList}\item 
+std\+::string {\bfseries message}
+\begin{DoxyCompactList}\small\item\em The message content. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Concrete command for sending messages to users in a chat room. 
+
+This class is a Concrete\+Command in the \doxylink{class_command}{Command} pattern, encapsulating the action of delivering a message to all users in a room. 
+
+\label{doc-constructors}
+\Hypertarget{class_send_message_command_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_send_message_command_a55a31ff1f34c2715025bd607dd532d71}\index{SendMessageCommand@{SendMessageCommand}!SendMessageCommand@{SendMessageCommand}}
+\index{SendMessageCommand@{SendMessageCommand}!SendMessageCommand@{SendMessageCommand}}
+\doxysubsubsection{\texorpdfstring{SendMessageCommand()}{SendMessageCommand()}}
+{\footnotesize\ttfamily \label{class_send_message_command_a55a31ff1f34c2715025bd607dd532d71} 
+Send\+Message\+Command\+::\+Send\+Message\+Command (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_chat_room}{Chat\+Room}} \texorpdfstring{$\ast$}{*}}]{room}{, }\item[{\mbox{\hyperlink{class_user}{User}} \texorpdfstring{$\ast$}{*}}]{user}{, }\item[{const std\+::string \&}]{msg}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_send_message_command}{Send\+Message\+Command}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em room} & The chat room to send the message to \\
+\hline
+{\em user} & The user sending the message \\
+\hline
+{\em msg} & The message content \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_send_message_command_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_send_message_command_ae6261a5ef02ead22e13d01ea5fc10e76}\index{SendMessageCommand@{SendMessageCommand}!execute@{execute}}
+\index{execute@{execute}!SendMessageCommand@{SendMessageCommand}}
+\doxysubsubsection{\texorpdfstring{execute()}{execute()}}
+{\footnotesize\ttfamily \label{class_send_message_command_ae6261a5ef02ead22e13d01ea5fc10e76} 
+void Send\+Message\+Command\+::execute (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Execute the send message command. 
+
+
+
+Implements \mbox{\hyperlink{class_command_a6fd7d9bd8df8bfc881e4d6c7cd1878b7}{Command}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{_send_message_command_8h}{Send\+Message\+Command.\+h}}\item 
+\mbox{\hyperlink{_send_message_command_8cpp}{Send\+Message\+Command.\+cpp}}\end{DoxyCompactItemize}

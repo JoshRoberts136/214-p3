@@ -1,0 +1,26 @@
+\doxysection{Notification\+System.\+h}
+\hypertarget{_notification_system_8h_source}{}\label{_notification_system_8h_source}\mbox{\hyperlink{_notification_system_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#ifndef\ NOTIFICATIONSYSTEM\_H}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#define\ NOTIFICATIONSYSTEM\_H}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{_observer_8h}{Observer.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_notification_system_ad595c346b25590ce90b488b5c6102f24}{NotificationSystem}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_observer}{Observer}}\ \{}
+\DoxyCodeLine{00022\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00023\ \ \ \ \ std::string\ systemName;\ }
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{class_notification_system_ad595c346b25590ce90b488b5c6102f24}{NotificationSystem}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00031\ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ \mbox{\hyperlink{class_notification_system_a0f48f431baacbe6b08b86fff2402314f}{\string~NotificationSystem}}();}
+\DoxyCodeLine{00036\ \ \ \ \ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_notification_system_ac4f79f62b4ecdc5401fbf3f2b5b33904}{update}}(\textcolor{keyword}{const}\ std::string\&\ event,\ \mbox{\hyperlink{class_user}{User}}*\ user,\ \mbox{\hyperlink{class_chat_room}{ChatRoom}}*\ room)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00044\ \};}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
